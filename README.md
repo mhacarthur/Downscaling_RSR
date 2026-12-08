@@ -28,6 +28,13 @@ The downscaling procedure is applied to one central pixel at a time (red dot in 
 
 The procedure is applied independently to each pixel in the study area to produce spatial fields of β and γ. It is repeated for each rainfall dataset.
 
+## Rain Gauge Data
+An observational dataset is compose for a total of 2900 rain gauge network, sparse for the Italian territory. This network provides a representative coverage of the Italian territory and a variety of rainfall regimes ([Figure 3](#fig3)).
+
+<a id="fig3"></a>
+![Rain gauges maps](figures/raingauge/rainguage_density.png)
+<p align="center"><em>Figure 3. Map of rain gauges, where (a) shows the spatial distribution of rain gauges across Italy (red points) and (b) indicates the regional rain gauge density (stations per 1000 $km^2$).</em></p>
+
 ## RSR Data
 
 *This section is currently being updated.*
