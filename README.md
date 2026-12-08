@@ -6,7 +6,7 @@ This methodology is based on the stochastic downscaling method proposed by [Zorz
 
 ## Study Area
 
-The study area is componse for the whole Italy territory. We will aply the downscaling methodology only in pixels inside the region showed in Figure [Figure 1](#fig1), where we can observe the extension of the territory and the names of the regions.
+The study area is componse for the whole Italy territory. We will aply the downscaling methodology only in pixels inside the region showed in [Figure 1](#fig1), where we can observe the extension of the territory and the names of the regions.
 
 <a id="fig1"></a>
 ![Study area, showing the Italy regions](figures/area/Italy_regions.png)
